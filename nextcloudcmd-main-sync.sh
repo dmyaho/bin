@@ -1,0 +1,1 @@
+/home/pi/docker-containers/bin/nextcloudcmd-main-sync.sh
